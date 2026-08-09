@@ -13,7 +13,7 @@ convention are filed too.
 ## Install
 
 ```sh
-bb plugin install git:https://github.com/OWNER/bb-plugin-auto-sections.git@main
+bb plugin install git:https://github.com/benegessarit/bb-plugin-auto-sections.git@main
 ```
 
 Or from a local checkout while developing:
