@@ -1,5 +1,8 @@
 # bb-plugin-auto-sections
 
+[![CI](https://github.com/benegessarit/bb-plugin-auto-sections/actions/workflows/ci.yml/badge.svg)](https://github.com/benegessarit/bb-plugin-auto-sections/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Automatically organizes the [bb](https://github.com/get-bb/bb) sidebar: threads
 whose titles start with a task key — `HOPS-5 · Pilot 4`, `TA-2 · Build the
 stash` — are filed into a sidebar section named after the key's prefix
@@ -9,6 +12,9 @@ The bb tasks plugin names delegated threads exactly this way (`KEY-n · title`),
 so with both plugins enabled every tasks project gets its own sidebar section
 with zero manual dragging. Manually titled threads that follow the same
 convention are filed too.
+
+<img src="assets/sidebar-sections.png" alt="bb sidebar with threads grouped into Later and HOPS sections" width="360">
+
 
 ## Install
 
