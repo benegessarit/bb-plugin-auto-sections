@@ -4,7 +4,7 @@
 // creating the section on first use. Each thread is filed at most once (a kv
 // marker remembers it), so dragging a thread out of a section afterwards
 // sticks — the plugin never re-files it.
-import type { BbPluginApi } from "@bb/plugin-sdk";
+import type { BbPluginApi } from "@get-bb/plugin-sdk";
 import { runSweep, type SweepResult } from "./core";
 
 const FILED_PREFIX = "filed:";
